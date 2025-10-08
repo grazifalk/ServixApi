@@ -1,0 +1,6 @@
+@ServixApi_HostAddress = http://localhost:5255
+
+GET {{ServixApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
